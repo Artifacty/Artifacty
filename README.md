@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Ideas into projects.">
+  <img src="./assets/baner.png" width="100%" alt="Ideas into projects.">
 </p>
 
 <h1 align="center">Hi, I'm Arty</h1>
@@ -14,26 +14,24 @@ I work with Python, C++, and PostgreSQL. I have experience developing Telegram a
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>
-  <a href="https://github.com/YOUR_USERNAME/REPOSITORY_ONE">
-    PROJECT_Wardenbot
-
-  </a>
-</h3>
-<p>PROJECT_ONE_DESCRIPTION</p>
-<p><code>PROJECT_ONE_STACK</code></p>
-<a href="https://github.com/YOUR_USERNAME/REPOSITORY_ONE">View project ↗</a>
+<h3><a href="https://github.com/Artifacty/Wardenbot">Wardenbot</a></h3>
+<p>
+Discord bot for the Foxhole Warden community.
+Player verification, clan operations, temporary voice channels
+and an automatically updated war map.
+</p>
+<p><code>Python · discord.py · SQLite</code></p>
+<a href="https://github.com/Artifacty/Wardenbot">View project ↗</a>
 </td>
-<td width="50%" valign="top">
-<h3>
-  <a href="https://github.com/YOUR_USERNAME/REPOSITORY_TWO">
-    PROJECT_Postrue_app
 
-  </a>
-</h3>
-<p>PROJECT_TWO_DESCRIPTION</p>
-<p><code>PROJECT_TWO_STACK</code></p>
-<a href="https://github.com/YOUR_USERNAME/REPOSITORY_TWO">View project ↗</a>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Artifacty/Postrue_app">Posture Guard</a></h3>
+<p>
+Windows app that monitors posture through a webcam
+and sends reminders. Video processing runs locally.
+</p>
+<p><code>Python · MediaPipe · OpenCV · Qt</code></p>
+<a href="https://github.com/Artifacty/Postrue_app">View project ↗</a>
 </td>
 </tr>
 </table>
